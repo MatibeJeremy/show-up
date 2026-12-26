@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "showup",
+    "slug": "showup",
+    "scheme": "showup",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#050706"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "b69d0191-4d03-43cd-b9f2-15623e73a745"
+      }
+    }
+  }
+}
